@@ -87,6 +87,11 @@ Step 1: Windows Baseline & Simulator Setup
 ![decoder](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/decoder.jpeg)
 ![logtestwazuhmanager](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/logtestwazuhmanager.jpeg)
 
+Conclusion
+AstroGuard SIEM establishes a working, verifiable baseline for custom rocket telemetry monitoring and anomaly detection across a Windows endpoint and an Ubuntu Wazuh manager, giving you a practical portfolio project you can present now and expand with additional attack scenarios or dashboard views.
+
+
+
 
 
 
