@@ -79,8 +79,7 @@ Fixes & Troubleshooting
 • Simulator log path flag: Pass --log-file /var/log/astroguard/telemetry.log when running scripts/astroguard_sim.py for the manager log file (or specify --udp-host and --udp-port for network streaming).
 Validation & Proof of Work
 Step 1: Windows Baseline & Simulator Setup
-
-[Wazuh Windows Service](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/README.md)
+![wazuhsvc](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/README.md)
 
 
 
