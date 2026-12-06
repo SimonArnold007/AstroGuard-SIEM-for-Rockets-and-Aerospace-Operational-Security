@@ -12,8 +12,6 @@ Rocket and aerospace telemetry streams face threats including command injection,
 
 ## System Architecture
 
-```text
-
 [Windows Endpoint]                           [Ubuntu Wazuh Manager (v4.14.11)]
 C:\logs\astroguard.log                       scripts/astroguard_sim.py
   └─ ASTROGUARD_TLM|[VEH-1]|[ASCENT]|[12000]   └─► /var/log/astroguard/telemetry.log
@@ -25,6 +23,7 @@ WazuhSvc (Automatic / Running) ───────────────► 
                                                          ├─► Phase 2: astroguard_decoder.xml
                                                          ├─► Phase 3: astroguard_rules.xml (Levels 3–12)
                                                          └─► /var/ossec/logs/alerts/alerts.json & Dashboard
+
 Rocket Telemetry Formats
 • Baseline Format: ASTROGUARD_TLM|[VEH-1]|[ASCENT]|[12000]
 • ASTROGUARD_TLM: Rocket telemetry stream identifier
@@ -34,6 +33,7 @@ Rocket Telemetry Formats
 • Simulator Descent Format (astroguard_sim.py):
 • ASTROGUARD_TLM|<VEHICLE_ID>|<phase>|ALT:<alt>m|VEL:<vel>m/s|PRESS:<press>bar|CMD:<cmd>|SRC:<src>
 • Simulates vehicle F9-B1062 across MECO, ENTRY_BURN, AERODYNAMIC_GUIDANCE, LANDING_BURN, and TOUCHDOWN, with optional --attack scenarios (spoof-cmd, spoof-sensor, pressure-flood) during LANDING_BURN.
+
 AstroGuard-SIEM/
 ├── README.md
 ├── docs/
@@ -53,25 +53,6 @@ AstroGuard-SIEM/
     │   └── astroguard_decoder.xml
     └── rules/
         └── astroguard_rules.xml
-
-Detection Engineering Matrix
-
-Tier                   Severity Level   Trigger Condition             Aerospace / MITRE ATT&CK Context
-
-Baseline / Heartbeat   Level 3          Nominal rocket telemetry      Normal operational baseline: filters
-                                        and expected flight phase     routine health frames
-                                        status values
-
-Subsystem Warning      Level 5-7        Threshold drift (e.g,          Degraded telemetry / impact on
-                                        pressure, altitude or          availability (MITRE T1565/ICS impair
-                                        velocity anomalies:            process)
-                                        pressure-flood/spoof-sensor
-
-Critical Anomaly       Level 8-12       Unauthorised command           Command injection / unauthorised
-                                        uplinks or critical out-of     unauthorised vehicle control
-                                        bounds states (e.g CMD:        (MITRE T1059 / T1499 equalivalent)
-                                        ABORT_ENGINE from SRC:
-                                        UNKNOWN_LINK)
 
 Deployment Runbook
 To deploy and verify this pipeline on the Windows endpoint and Ubuntu Wazuh Manager:
@@ -99,13 +80,7 @@ Fixes & Troubleshooting
 Validation & Proof of Work
 Step 1: Windows Baseline & Simulator Setup
 
-
-![wazuhsvc.jpeg](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/wazuhsvc.jpeg)
-
-
-
-
-
+![Wazuh Windows Service](https://github.com/<your-username>/<your-repo>/blob/main/wazuhsvc.jpeg?raw=true)
 
 
 
