@@ -97,8 +97,6 @@ Fixes & Troubleshooting
 • Simulator log path flag: Pass --log-file /var/log/astroguard/telemetry.log when running scripts/astroguard_sim.py for the manager log file (or specify --udp-host and --udp-port for network streaming).
 Validation & Proof of Work
 Step 1: Windows Baseline & Simulator Setup
-<img width="3024" height="4032" alt="wazuhsvc" src="https://github.com/user-attachments/assets/bb45399e-7b20-49d3-a74c-25eda1338a1e" />
-
 
 
 
