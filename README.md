@@ -98,8 +98,7 @@ Fixes & Troubleshooting
 Validation & Proof of Work
 Step 1: Windows Baseline & Simulator Setup
 
-
-
+![
 
 
 
