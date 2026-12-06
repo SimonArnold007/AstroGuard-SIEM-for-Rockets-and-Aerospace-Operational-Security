@@ -71,3 +71,37 @@ Critical Anomaly       Level 8-12       Unauthorised command           Command i
                                         bounds states (e.g CMD:        (MITRE T1059 / T1499 equalivalent)
                                         ABORT_ENGINE from SRC:
                                         UNKNOWN_LINK)
+
+Deployment Runbook
+To deploy and verify this pipeline on the Windows endpoint and Ubuntu Wazuh Manager:
+1. On the Windows endpoint, confirm WazuhSvc is set to Automatic and Running in services.msc, verify C:\Program Files (x86)\ossec-agent\ossec.conf, and create the baseline log with Get-Content inspection:
+
+$p = "C:\logs\astroguard.log"
+New-Item -Path $p -ItemType File -Force | Out-Null
+Add-Content -Path $p -Value "ASTROGUARD_TLM|[VEH-1]|[ASCENT]|[12000]"
+Get-Content -Path "C:\logs\astroguard.log" -Tail 5
+
+2. On Ubuntu, prepare /var/log/astroguard/telemetry.log (sudo mkdir -p /var/log/astroguard, sudo touch /var/log/astroguard/telemetry.log, sudo chmod 644 /var/log/astroguard/telemetry.log) and add a <localfile> entry in /var/ossec/etc/ossec.conf pointing to /var/log/astroguard/telemetry.log (syslog).
+3. Copy wazuh-config/decoders/astroguard_decoder.xml to /var/ossec/etc/decoders/ and wazuh-config/rules/astroguard_rules.xml to /var/ossec/etc/rules/, setting wazuh:wazuh ownership and 660 permissions.
+4. Validate syntax, test frames, and restart the manager:
+
+sudo xmllint --noout /var/ossec/etc/decoders/astroguard_decoder.xml
+sudo xmllint --noout /var/ossec/etc/rules/astroguard_rules.xml
+sudo /var/ossec/bin/wazuh-analysisd -t
+sudo systemctl restart wazuh-manager
+sudo /var/ossec/bin/wazuh-logtest
+
+Fixes & Troubleshooting
+• PowerShell bracket/pipe errors: Do not paste raw [ / ] / | telemetry strings directly at the PowerShell prompt as commands; inspect files with Get-Content, replace placeholder paths (DirectoryNotFoundException), avoid single-line multi-command pastes (UnexpectedToken), and include -Path (ParameterBindingException).
+• Decoder and manager errors: Resolve offset/configuration errors ((2120), (2107), (1202)) and Phase 2 No decoder matched results in astroguard_decoder.xml before restarting wazuh-manager.
+• Simulator log path flag: Pass --log-file /var/log/astroguard/telemetry.log when running scripts/astroguard_sim.py for the manager log file (or specify --udp-host and --udp-port for network streaming).
+Validation & Proof of Work
+Step 1: Windows Baseline & Simulator Setup
+
+
+
+
+
+
+
+
