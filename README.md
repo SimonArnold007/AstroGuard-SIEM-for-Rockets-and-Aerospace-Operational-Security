@@ -80,7 +80,7 @@ Fixes & Troubleshooting
 Validation & Proof of Work
 Step 1: Windows Baseline & Simulator Setup
 
-![Wazuh Windows Service](https://github.com/<your-username>/<your-repo>/blob/main/wazuhsvc.jpeg?raw=true)
+![Wazuh Windows Service](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/README.md)
 
 
 
