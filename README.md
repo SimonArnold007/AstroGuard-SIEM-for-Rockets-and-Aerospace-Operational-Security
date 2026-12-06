@@ -13,6 +13,7 @@ Rocket and aerospace telemetry streams face threats including command injection,
 ## System Architecture
 
 ```text
+
 [Windows Endpoint]                           [Ubuntu Wazuh Manager (v4.14.11)]
 C:\logs\astroguard.log                       scripts/astroguard_sim.py
   └─ ASTROGUARD_TLM|[VEH-1]|[ASCENT]|[12000]   └─► /var/log/astroguard/telemetry.log
