@@ -99,7 +99,7 @@ Validation & Proof of Work
 Step 1: Windows Baseline & Simulator Setup
 (See wazuhsvc.jpeg file)
 
-![Wazuh Service](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/wazuhsvc.jpeg)
+![wazuhsvc](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/wazuhsvc.jpeg)
 
 
 
