@@ -83,6 +83,7 @@ Step 1: Windows Baseline & Simulator Setup
 ![ossec1](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/ossec1.jpeg)
 ![ossec2](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/ossec2.jpeg)
 ![baseline](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/baseline.jpeg)
+![python](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/python.jpeg)
 
 
 
