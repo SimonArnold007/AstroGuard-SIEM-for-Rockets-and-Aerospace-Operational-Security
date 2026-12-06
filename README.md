@@ -81,6 +81,8 @@ Validation & Proof of Work
 Step 1: Windows Baseline & Simulator Setup
 ![wazuhsvc](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/wazuhsvc.jpeg)
 ![ossec1](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/ossec1.jpeg)
+![ossec2](https://github.com/SimonArnold007/AstroGuard-SIEM-for-Rockets-and-Aerospace-Operational-Security/blob/main/ossec2.jpeg)
+
 
 
 
